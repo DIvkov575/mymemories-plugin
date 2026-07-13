@@ -15,9 +15,9 @@
       "category": "productivity",
       "source": {
         "source": "github",
-        "repo": "DIvkov575/mymemories"
+        "repo": "DIvkov575/mymemories-plugin"
       },
-      "homepage": "https://github.com/DIvkov575/mymemories"
+      "homepage": "https://github.com/DIvkov575/mymemories-plugin"
     }
   ]
 }

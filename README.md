@@ -25,7 +25,7 @@ project's partition is *symlinked* back into the path the harness loads from.
 ## Install
 
 ```
-/plugin marketplace add DIvkov575/mymemories
+/plugin marketplace add DIvkov575/mymemories-plugin
 /plugin install mymemories@mymemories
 ```
 
@@ -45,7 +45,7 @@ hook the first time they're opened with memories.
 
 ```
 .claude-plugin/plugin.json       plugin manifest
-.claude-plugin/marketplace.json  so `/plugin marketplace add DIvkov575/mymemories` works
+.claude-plugin/marketplace.json  so `/plugin marketplace add DIvkov575/mymemories-plugin` works
 commands/memorize.md             the /memorize command
 hooks/hooks.json                 registers the SessionStart hook
 hooks/session-start.sh           autolink + git pull --ff-only (backgrounded)
