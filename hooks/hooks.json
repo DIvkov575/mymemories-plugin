@@ -1,0 +1,16 @@
+{
+  "description": "mymemories: on session start, symlink this project's memory partition into the central repo and pull it down (best-effort, backgrounded).",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

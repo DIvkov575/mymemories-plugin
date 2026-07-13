@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mymemories",
+  "description": "Persistent per-project memory for Claude Code — central sync, lazy load, and hand-invoked consolidation.",
+  "owner": {
+    "name": "DIvkov575"
+  },
+  "plugins": [
+    {
+      "name": "mymemories",
+      "description": "Persistent, per-project memory for Claude Code backed by one central git repo. Central sync + lazy load, a /memorize command, and a hand-invoked memory-consolidation ('dream') skill.",
+      "author": {
+        "name": "DIvkov575"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "DIvkov575/mymemories"
+      },
+      "homepage": "https://github.com/DIvkov575/mymemories"
+    }
+  ]
+}

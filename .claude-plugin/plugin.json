@@ -1,0 +1,12 @@
+{
+  "name": "mymemories",
+  "description": "Persistent, per-project memory for Claude Code backed by one central git repo. Central sync + lazy load, a /memorize command, and a hand-invoked memory-consolidation ('dream') skill.",
+  "version": "1.0.0",
+  "author": {
+    "name": "DIvkov575"
+  },
+  "homepage": "https://github.com/DIvkov575/mymemories",
+  "repository": "https://github.com/DIvkov575/mymemories",
+  "license": "MIT",
+  "keywords": ["memory", "persistence", "consolidation", "git", "context"]
+}
